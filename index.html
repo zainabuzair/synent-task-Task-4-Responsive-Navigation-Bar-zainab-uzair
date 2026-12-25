@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Navigation Bar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <!-- Brand Logo -->
+      <a href="#" class="logo">
+        <span class="logo-mark">&#9670;</span>
+        <span class="logo-text">AcmeUI</span>
+      </a>
+
+      <!-- Hamburger Toggle Button (Mobile) -->
+      <button
+        class="hamburger"
+        id="hamburgerBtn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+        <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item nav-cta">
+          <a href="#contact" class="btn-primary">Get Started</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Demo Page Content -->
+  <main class="demo-content">
+    <section id="home" class="demo-section">
+      <h1>Responsive Navigation Bar</h1>
+      <p>Resize your browser window or open DevTools mobile view to test the animated hamburger drawer and smooth scrolling.</p>
+    </section>
+    <section id="features" class="demo-section">
+      <h2>Features</h2>
+      <p>Accessible ARIA states, Escape-key closing, outside-click dismissal, and smooth CSS transitions.</p>
+    </section>
+    <section id="pricing" class="demo-section">
+      <h2>Pricing</h2>
+      <p>Clean Flexbox layout that adapts seamlessly from wide desktop viewports to compact mobile screens.</p>
+    </section>
+    <section id="about" class="demo-section">
+      <h2>About</h2>
+      <p>Separated into modular HTML, CSS, and JavaScript files for easy integration into any project.</p>
+    </section>
+    <section id="contact" class="demo-section">
+      <h2>Get Started</h2>
+      <p>Drop index.html, styles.css, and script.js into your project folder and customize the colors via CSS variables.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
